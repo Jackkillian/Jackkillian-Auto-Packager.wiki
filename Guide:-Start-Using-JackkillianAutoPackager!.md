@@ -1,15 +1,8 @@
 # Guide: Start Using JackkillianAutoPackager!
 ***  
-It is assumed that you already have **JackkillianAutoPackager** installed. If not run the following in your command line:  
-```
-pip install JackkillianAutoPackager
-```
-***  
-To start using JackkillianAutoPackager, run the following in your Python IDE:  
-```
-import JackkillianAutoPackager
-JackkillianAutoPackager.main()
-```
+It is assumed that you already have **JackkillianAutoPackager** installed. If not [click here to go to the installation guide](https://github.com/Jackkillian/Jackkillian-Auto-Packager/wiki/Guide:-Installing-JackkillianAutoPackager)  
+And then run the file.
+***
 A window will pop up looking like so:  
 ***  
 ![Screenshot of JackkillianAutoPackager](https://i.imgur.com/mvvfTjyg.png)  
