@@ -1,0 +1,2 @@
+[Installing](https://github.com/Jackkillian/Jackkillian-Auto-Packager/wiki/Guide:-Installing-JackkillianAutoPackager)  
+[Using](https://github.com/Jackkillian/Jackkillian-Auto-Packager/wiki/Guide:-Start-Using-JackkillianAutoPackager!)
